@@ -1,0 +1,27 @@
+
+# Eclipse workspace files
+.metadata/
+
+# Compiled Java files
+bin/
+*.class
+
+# Build output
+target/
+build/
+
+# IDE files
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Environment and secret files
+.env
+.env.*
+!.env.example
+
+# Operating system files
+.DS_Store
+Thumbs.db
